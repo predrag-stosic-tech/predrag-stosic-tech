@@ -26,3 +26,5 @@ Former Serbian Army Captain (9 years) — the discipline and leadership I built 
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/predrag-stosic)
+
+[![XING](https://img.shields.io/badge/XING-006567?style=flat&logo=xing&logoColor=white)](https://xing.com/profile/Predrag_Stosic012153)
