@@ -1,16 +1,28 @@
-## Hi there 👋
+# Predrag Stosic
 
-<!--
-**predrag-stosic-tech/predrag-stosic-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tech Lead & Senior R&D Engineer | AI/ML Integration**
 
-Here are some ideas to get you started:
+Building intelligent systems and leading engineering teams. Currently at Emposo GmbH (Hays), working on AI/RAG pipelines, event-driven microservices, and full-scale system modernizations.
+Former Serbian Army Captain (9 years) — the discipline and leadership I built there drives everything I do in tech.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I work with
+
+**AI/ML:** Python, RAG, LLMs, LangChain, Hugging Face, PyTorch
+**Backend:** Node.js, NestJS, Express, Koa, C#/.NET Core, Java, FastAPI
+**Frontend:** TypeScript, React, Angular, Vue,
+**Infrastructure:** Azure, Docker, Kubernetes, CI/CD, PostgreSQL, MongoDB
+
+---
+
+### What I'm currently building
+
+- Custom AI/RAG pipeline for analyzing complex technical documents (Python + React)
+- Event-driven microservices platform on Azure (20+ services)
+
+---
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/predrag-stosic)
